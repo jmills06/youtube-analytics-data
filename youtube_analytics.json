@@ -1,14 +1,13 @@
 {
-  "last_updated": "2026-12-02",
-  "total_watch_hours": 2562.5,
-  "avg_view_duration": 297,
+  "last_updated": "2026-12-03",
+  "total_watch_hours": 2580.7,
+  "avg_view_duration": 215,
   "duration_change": null,
   "avg_view_percentage": 29.1,
-  "subscribers_gained": 323,
+  "subscribers_gained": 328,
   "subscribers_lost": 31,
   "subscriber_growth_chart": {
     "labels": [
-      "Nov 02",
       "Nov 03",
       "Nov 04",
       "Nov 05",
@@ -35,10 +34,10 @@
       "Nov 26",
       "Nov 27",
       "Nov 28",
-      "Nov 29"
+      "Nov 29",
+      "Nov 30"
     ],
     "values": [
-      2,
       0,
       1,
       32,
@@ -65,19 +64,20 @@
       2,
       2,
       11,
-      3
+      3,
+      7
     ]
   },
   "traffic_sources": {
-    "search": 18,
+    "search": 19,
     "browse": 5,
     "external": 2,
-    "other": 75
+    "other": 74
   },
   "best_video": {
     "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
-    "views": 17477,
-    "watch_hours": 892.7,
+    "views": 17586,
+    "watch_hours": 894.7,
     "likes": 210
   },
   "video_launches": [
@@ -85,7 +85,7 @@
       "date": "Nov 05",
       "full_date": "2026-11-05",
       "title": "Ep. 23 \u2013 eBay&#39;s FCC Rule, Buying Used Ham Gear and Icom ID-5200A After a Month",
-      "views": 546,
+      "views": 549,
       "likes": 17,
       "video_id": "DJPUu0-SY4M"
     },
@@ -93,16 +93,16 @@
       "date": "Nov 05",
       "full_date": "2026-11-05",
       "title": "Xiegu G7250 Unboxing: Gimmick or Game Changer? 100w, Remote Head?",
-      "views": 5025,
-      "likes": 101,
+      "views": 5034,
+      "likes": 102,
       "video_id": "o3IvIljMYcA"
     },
     {
       "date": "Nov 06",
       "full_date": "2026-11-06",
       "title": "The G7250 Radio Feels Like a Serious Upgrade #shorts",
-      "views": 1521,
-      "likes": 14,
+      "views": 1538,
+      "likes": 15,
       "video_id": "9WqorzgaswA"
     },
     {
@@ -117,15 +117,15 @@
       "date": "Nov 06",
       "full_date": "2026-11-06",
       "title": "Xiegu G7250 Deep Dive: Release Firmware Menus and Settings on Day 1",
-      "views": 4919,
-      "likes": 94,
+      "views": 4960,
+      "likes": 95,
       "video_id": "JV4nTSKaWgY"
     },
     {
       "date": "Nov 08",
       "full_date": "2026-11-08",
       "title": "Icom IC-7110 FCC Approved: What the Filing Actually Reveals",
-      "views": 14860,
+      "views": 14905,
       "likes": 169,
       "video_id": "kuN7OPls0W0"
     },
@@ -133,7 +133,7 @@
       "date": "Nov 13",
       "full_date": "2026-11-13",
       "title": "System Online: Networking the Xiegu G7250 with WFView and HDSDR in Firmware 1.0.1",
-      "views": 3859,
+      "views": 3900,
       "likes": 63,
       "video_id": "bdy9Dgqr4Uw"
     },
@@ -141,7 +141,7 @@
       "date": "Nov 19",
       "full_date": "2026-11-19",
       "title": "QRV Ham Radio App: Live Spots and Band Alerts for Your Grid with Developer Adam K2CAT",
-      "views": 601,
+      "views": 604,
       "likes": 22,
       "video_id": "Q282efZmVu8"
     },
@@ -149,7 +149,7 @@
       "date": "Nov 20",
       "full_date": "2026-11-20",
       "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
-      "views": 17634,
+      "views": 17737,
       "likes": 210,
       "video_id": "ZDMf0apdTXw"
     },
@@ -157,7 +157,7 @@
       "date": "Nov 20",
       "full_date": "2026-11-20",
       "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
-      "views": 7953,
+      "views": 8124,
       "likes": 195,
       "video_id": "-YIabHNhRkg"
     },
@@ -165,8 +165,8 @@
       "date": "Nov 28",
       "full_date": "2026-11-28",
       "title": "Ham Radio Holiday Gift Guide 2026: Kenwood TH-D75, Yaesu FTX-1, RigExpert MATCH and More",
-      "views": 2216,
-      "likes": 56,
+      "views": 2286,
+      "likes": 57,
       "video_id": "zPF5xul_Tyc"
     }
   ]
