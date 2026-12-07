@@ -1,14 +1,13 @@
 {
-  "last_updated": "2026-12-06",
-  "total_watch_hours": 2625.2,
-  "avg_view_duration": 398,
+  "last_updated": "2026-12-07",
+  "total_watch_hours": 2552.9,
+  "avg_view_duration": 310,
   "duration_change": null,
-  "avg_view_percentage": 28.7,
-  "subscribers_gained": 303,
+  "avg_view_percentage": 28.8,
+  "subscribers_gained": 292,
   "subscribers_lost": 25,
   "subscriber_growth_chart": {
     "labels": [
-      "Nov 06",
       "Nov 07",
       "Nov 08",
       "Nov 09",
@@ -35,10 +34,10 @@
       "Nov 30",
       "Dec 01",
       "Dec 02",
-      "Dec 03"
+      "Dec 03",
+      "Dec 04"
     ],
     "values": [
-      18,
       18,
       22,
       5,
@@ -65,51 +64,28 @@
       7,
       5,
       2,
+      7,
       7
     ]
   },
   "traffic_sources": {
     "search": 19,
-    "browse": 6,
+    "browse": 5,
     "external": 2,
-    "other": 73
+    "other": 74
   },
   "best_video": {
     "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
-    "views": 17799,
-    "watch_hours": 898.2,
+    "views": 17852,
+    "watch_hours": 899.8,
     "likes": 210
   },
   "video_launches": [
     {
-      "date": "Nov 06",
-      "full_date": "2026-11-06",
-      "title": "The G7250 Radio Feels Like a Serious Upgrade #shorts",
-      "views": 1604,
-      "likes": 15,
-      "video_id": "9WqorzgaswA"
-    },
-    {
-      "date": "Nov 06",
-      "full_date": "2026-11-06",
-      "title": "Buying Used Ham Radio Gear? What New Hams Should Know #shorts",
-      "views": 116,
-      "likes": 5,
-      "video_id": "dekVm9EdtI0"
-    },
-    {
-      "date": "Nov 06",
-      "full_date": "2026-11-06",
-      "title": "Xiegu G7250 Deep Dive: Release Firmware Menus and Settings on Day 1",
-      "views": 5134,
-      "likes": 97,
-      "video_id": "JV4nTSKaWgY"
-    },
-    {
       "date": "Nov 08",
       "full_date": "2026-11-08",
       "title": "Icom IC-7110 FCC Approved: What the Filing Actually Reveals",
-      "views": 15114,
+      "views": 15205,
       "likes": 169,
       "video_id": "kuN7OPls0W0"
     },
@@ -117,7 +93,7 @@
       "date": "Nov 13",
       "full_date": "2026-11-13",
       "title": "System Online: Networking the Xiegu G7250 with WFView and HDSDR in Firmware 1.0.1",
-      "views": 4046,
+      "views": 4132,
       "likes": 65,
       "video_id": "bdy9Dgqr4Uw"
     },
@@ -125,7 +101,7 @@
       "date": "Nov 19",
       "full_date": "2026-11-19",
       "title": "QRV Ham Radio App: Live Spots and Band Alerts for Your Grid with Developer Adam K2CAT",
-      "views": 621,
+      "views": 622,
       "likes": 22,
       "video_id": "Q282efZmVu8"
     },
@@ -133,15 +109,15 @@
       "date": "Nov 20",
       "full_date": "2026-11-20",
       "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
-      "views": 17886,
-      "likes": 210,
+      "views": 17925,
+      "likes": 211,
       "video_id": "ZDMf0apdTXw"
     },
     {
       "date": "Nov 20",
       "full_date": "2026-11-20",
       "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
-      "views": 8419,
+      "views": 8548,
       "likes": 196,
       "video_id": "-YIabHNhRkg"
     },
@@ -149,7 +125,7 @@
       "date": "Nov 28",
       "full_date": "2026-11-28",
       "title": "Ham Radio Holiday Gift Guide 2026: Kenwood TH-D75, Yaesu FTX-1, RigExpert MATCH and More",
-      "views": 2377,
+      "views": 2405,
       "likes": 58,
       "video_id": "zPF5xul_Tyc"
     },
@@ -157,16 +133,16 @@
       "date": "Dec 03",
       "full_date": "2026-12-03",
       "title": "HUGE G7250 Firmware Update: FT8 Native on Device  (Plus RTTY, SSTV, and More!)",
-      "views": 2086,
-      "likes": 58,
+      "views": 2165,
+      "likes": 59,
       "video_id": "nyqE_aN9RJI"
     },
     {
       "date": "Dec 03",
       "full_date": "2026-12-03",
       "title": "2027 Ham Radio Predictions: Will Yaesu Launch a New Radio? Icom, Xiegu and Custom Firmware",
-      "views": 1718,
-      "likes": 30,
+      "views": 1848,
+      "likes": 31,
       "video_id": "810NZu3qTNA"
     }
   ]
