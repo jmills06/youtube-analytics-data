@@ -1,14 +1,13 @@
 {
-  "last_updated": "2026-12-07",
-  "total_watch_hours": 2552.9,
-  "avg_view_duration": 310,
+  "last_updated": "2026-12-08",
+  "total_watch_hours": 2470.2,
+  "avg_view_duration": 243,
   "duration_change": null,
-  "avg_view_percentage": 28.8,
-  "subscribers_gained": 292,
+  "avg_view_percentage": 29.0,
+  "subscribers_gained": 276,
   "subscribers_lost": 25,
   "subscriber_growth_chart": {
     "labels": [
-      "Nov 07",
       "Nov 08",
       "Nov 09",
       "Nov 10",
@@ -35,10 +34,10 @@
       "Dec 01",
       "Dec 02",
       "Dec 03",
-      "Dec 04"
+      "Dec 04",
+      "Dec 05"
     ],
     "values": [
-      18,
       22,
       5,
       6,
@@ -65,19 +64,20 @@
       5,
       2,
       7,
-      7
+      7,
+      2
     ]
   },
   "traffic_sources": {
-    "search": 19,
+    "search": 20,
     "browse": 5,
     "external": 2,
-    "other": 74
+    "other": 73
   },
   "best_video": {
     "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
-    "views": 17852,
-    "watch_hours": 899.8,
+    "views": 17885,
+    "watch_hours": 900.0,
     "likes": 210
   },
   "video_launches": [
@@ -85,7 +85,7 @@
       "date": "Nov 08",
       "full_date": "2026-11-08",
       "title": "Icom IC-7110 FCC Approved: What the Filing Actually Reveals",
-      "views": 15205,
+      "views": 15241,
       "likes": 169,
       "video_id": "kuN7OPls0W0"
     },
@@ -93,7 +93,7 @@
       "date": "Nov 13",
       "full_date": "2026-11-13",
       "title": "System Online: Networking the Xiegu G7250 with WFView and HDSDR in Firmware 1.0.1",
-      "views": 4132,
+      "views": 4188,
       "likes": 65,
       "video_id": "bdy9Dgqr4Uw"
     },
@@ -109,7 +109,7 @@
       "date": "Nov 20",
       "full_date": "2026-11-20",
       "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
-      "views": 17925,
+      "views": 17962,
       "likes": 211,
       "video_id": "ZDMf0apdTXw"
     },
@@ -117,15 +117,15 @@
       "date": "Nov 20",
       "full_date": "2026-11-20",
       "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
-      "views": 8548,
-      "likes": 196,
+      "views": 8642,
+      "likes": 197,
       "video_id": "-YIabHNhRkg"
     },
     {
       "date": "Nov 28",
       "full_date": "2026-11-28",
       "title": "Ham Radio Holiday Gift Guide 2026: Kenwood TH-D75, Yaesu FTX-1, RigExpert MATCH and More",
-      "views": 2405,
+      "views": 2409,
       "likes": 58,
       "video_id": "zPF5xul_Tyc"
     },
@@ -133,15 +133,15 @@
       "date": "Dec 03",
       "full_date": "2026-12-03",
       "title": "HUGE G7250 Firmware Update: FT8 Native on Device  (Plus RTTY, SSTV, and More!)",
-      "views": 2165,
-      "likes": 59,
+      "views": 2208,
+      "likes": 60,
       "video_id": "nyqE_aN9RJI"
     },
     {
       "date": "Dec 03",
       "full_date": "2026-12-03",
       "title": "2027 Ham Radio Predictions: Will Yaesu Launch a New Radio? Icom, Xiegu and Custom Firmware",
-      "views": 1848,
+      "views": 1916,
       "likes": 31,
       "video_id": "810NZu3qTNA"
     }
