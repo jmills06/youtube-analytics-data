@@ -1,14 +1,13 @@
 {
-  "last_updated": "2026-12-15",
-  "total_watch_hours": 2222.7,
-  "avg_view_duration": 264,
+  "last_updated": "2026-12-16",
+  "total_watch_hours": 2216.5,
+  "avg_view_duration": 232,
   "duration_change": null,
-  "avg_view_percentage": 28.2,
-  "subscribers_gained": 241,
+  "avg_view_percentage": 28.1,
+  "subscribers_gained": 239,
   "subscribers_lost": 17,
   "subscriber_growth_chart": {
     "labels": [
-      "Nov 15",
       "Nov 16",
       "Nov 17",
       "Nov 18",
@@ -35,10 +34,10 @@
       "Dec 09",
       "Dec 10",
       "Dec 11",
-      "Dec 12"
+      "Dec 12",
+      "Dec 13"
     ],
     "values": [
-      4,
       0,
       3,
       2,
@@ -65,7 +64,8 @@
       5,
       8,
       3,
-      1
+      1,
+      2
     ]
   },
   "traffic_sources": {
@@ -76,8 +76,8 @@
   },
   "best_video": {
     "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
-    "views": 18074,
-    "watch_hours": 902.6,
+    "views": 18092,
+    "watch_hours": 902.7,
     "likes": 211
   },
   "video_launches": [
@@ -93,7 +93,7 @@
       "date": "Nov 20",
       "full_date": "2026-11-20",
       "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
-      "views": 18095,
+      "views": 18106,
       "likes": 211,
       "video_id": "ZDMf0apdTXw"
     },
@@ -101,7 +101,7 @@
       "date": "Nov 20",
       "full_date": "2026-11-20",
       "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
-      "views": 9101,
+      "views": 9197,
       "likes": 204,
       "video_id": "-YIabHNhRkg"
     },
@@ -109,7 +109,7 @@
       "date": "Nov 28",
       "full_date": "2026-11-28",
       "title": "Ham Radio Holiday Gift Guide 2026: Kenwood TH-D75, Yaesu FTX-1, RigExpert MATCH and More",
-      "views": 2489,
+      "views": 2495,
       "likes": 59,
       "video_id": "zPF5xul_Tyc"
     },
@@ -117,15 +117,15 @@
       "date": "Dec 03",
       "full_date": "2026-12-03",
       "title": "HUGE G7250 Firmware Update: FT8 Native on Device  (Plus RTTY, SSTV, and More!)",
-      "views": 2486,
-      "likes": 63,
+      "views": 2505,
+      "likes": 64,
       "video_id": "nyqE_aN9RJI"
     },
     {
       "date": "Dec 03",
       "full_date": "2026-12-03",
       "title": "2027 Ham Radio Predictions: Will Yaesu Launch a New Radio? Icom, Xiegu and Custom Firmware",
-      "views": 2133,
+      "views": 2158,
       "likes": 32,
       "video_id": "810NZu3qTNA"
     },
@@ -133,7 +133,7 @@
       "date": "Dec 08",
       "full_date": "2026-12-08",
       "title": "Easy Holiday Awards: Operating 12 Days of QRZ at 500w",
-      "views": 983,
+      "views": 1000,
       "likes": 35,
       "video_id": "kcL0I6lRPfM"
     },
@@ -141,8 +141,8 @@
       "date": "Dec 10",
       "full_date": "2026-12-10",
       "title": "Yaesu VX-6R Is Disappearing: The Last VX Handheld After 20 Years",
-      "views": 1705,
-      "likes": 34,
+      "views": 1782,
+      "likes": 38,
       "video_id": "eWnHKfOV3Aw"
     }
   ]
