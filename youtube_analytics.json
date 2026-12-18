@@ -1,14 +1,13 @@
 {
-  "last_updated": "2026-12-17",
-  "total_watch_hours": 2222.2,
-  "avg_view_duration": 206,
+  "last_updated": "2026-12-18",
+  "total_watch_hours": 2226.1,
+  "avg_view_duration": 241,
   "duration_change": null,
   "avg_view_percentage": 28.1,
-  "subscribers_gained": 242,
+  "subscribers_gained": 243,
   "subscribers_lost": 16,
   "subscriber_growth_chart": {
     "labels": [
-      "Nov 17",
       "Nov 18",
       "Nov 19",
       "Nov 20",
@@ -35,10 +34,10 @@
       "Dec 11",
       "Dec 12",
       "Dec 13",
-      "Dec 14"
+      "Dec 14",
+      "Dec 15"
     ],
     "values": [
-      3,
       2,
       8,
       35,
@@ -65,6 +64,7 @@
       3,
       1,
       2,
+      4,
       4
     ]
   },
@@ -76,8 +76,8 @@
   },
   "best_video": {
     "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
-    "views": 18102,
-    "watch_hours": 902.7,
+    "views": 18109,
+    "watch_hours": 902.8,
     "likes": 211
   },
   "video_launches": [
@@ -85,15 +85,15 @@
       "date": "Nov 19",
       "full_date": "2026-11-19",
       "title": "QRV Ham Radio App: Live Spots and Band Alerts for Your Grid with Developer Adam K2CAT",
-      "views": 637,
-      "likes": 23,
+      "views": 645,
+      "likes": 24,
       "video_id": "Q282efZmVu8"
     },
     {
       "date": "Nov 20",
       "full_date": "2026-11-20",
       "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
-      "views": 18120,
+      "views": 18146,
       "likes": 211,
       "video_id": "ZDMf0apdTXw"
     },
@@ -101,15 +101,15 @@
       "date": "Nov 20",
       "full_date": "2026-11-20",
       "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
-      "views": 9301,
-      "likes": 206,
+      "views": 9385,
+      "likes": 207,
       "video_id": "-YIabHNhRkg"
     },
     {
       "date": "Nov 28",
       "full_date": "2026-11-28",
       "title": "Ham Radio Holiday Gift Guide 2026: Kenwood TH-D75, Yaesu FTX-1, RigExpert MATCH and More",
-      "views": 2525,
+      "views": 2542,
       "likes": 59,
       "video_id": "zPF5xul_Tyc"
     },
@@ -117,33 +117,41 @@
       "date": "Dec 03",
       "full_date": "2026-12-03",
       "title": "HUGE G7250 Firmware Update: FT8 Native on Device  (Plus RTTY, SSTV, and More!)",
-      "views": 2543,
-      "likes": 65,
+      "views": 2583,
+      "likes": 66,
       "video_id": "nyqE_aN9RJI"
     },
     {
       "date": "Dec 03",
       "full_date": "2026-12-03",
       "title": "2027 Ham Radio Predictions: Will Yaesu Launch a New Radio? Icom, Xiegu and Custom Firmware",
-      "views": 2181,
-      "likes": 32,
+      "views": 2201,
+      "likes": 35,
       "video_id": "810NZu3qTNA"
     },
     {
       "date": "Dec 08",
       "full_date": "2026-12-08",
       "title": "Easy Holiday Awards: Operating 12 Days of QRZ at 500w",
-      "views": 1009,
-      "likes": 35,
+      "views": 1040,
+      "likes": 36,
       "video_id": "kcL0I6lRPfM"
     },
     {
       "date": "Dec 10",
       "full_date": "2026-12-10",
       "title": "Yaesu VX-6R Is Disappearing: The Last VX Handheld After 20 Years",
-      "views": 1845,
-      "likes": 41,
+      "views": 1888,
+      "likes": 43,
       "video_id": "eWnHKfOV3Aw"
+    },
+    {
+      "date": "Dec 17",
+      "full_date": "2026-12-17",
+      "title": "Yaesu FT-891 Hacked: Custom Firmware for the 10 Year Old Rig Yaesu Left Behind",
+      "views": 13580,
+      "likes": 370,
+      "video_id": "YKIxAs_NAbo"
     }
   ]
 }
