@@ -1,14 +1,13 @@
 {
-  "last_updated": "2026-12-30",
-  "total_watch_hours": 3360.6,
-  "avg_view_duration": 244,
+  "last_updated": "2026-12-31",
+  "total_watch_hours": 3379.0,
+  "avg_view_duration": 328,
   "duration_change": null,
   "avg_view_percentage": 17.4,
-  "subscribers_gained": 390,
-  "subscribers_lost": 23,
+  "subscribers_gained": 388,
+  "subscribers_lost": 25,
   "subscriber_growth_chart": {
     "labels": [
-      "Nov 30",
       "Dec 01",
       "Dec 02",
       "Dec 03",
@@ -35,10 +34,10 @@
       "Dec 24",
       "Dec 25",
       "Dec 26",
-      "Dec 27"
+      "Dec 27",
+      "Dec 28"
     ],
     "values": [
-      7,
       5,
       2,
       7,
@@ -65,7 +64,8 @@
       7,
       5,
       6,
-      5
+      5,
+      3
     ]
   },
   "traffic_sources": {
@@ -76,16 +76,16 @@
   },
   "best_video": {
     "title": "Yaesu FT-891 Hacked: Custom Firmware for the 10 Year Old Rig Yaesu Left Behind",
-    "views": 26373,
-    "watch_hours": 2389.6,
-    "likes": 559
+    "views": 26612,
+    "watch_hours": 2410.7,
+    "likes": 561
   },
   "video_launches": [
     {
       "date": "Dec 03",
       "full_date": "2026-12-03",
       "title": "HUGE G7250 Firmware Update: FT8 Native on Device  (Plus RTTY, SSTV, and More!)",
-      "views": 2693,
+      "views": 2699,
       "likes": 66,
       "video_id": "nyqE_aN9RJI"
     },
@@ -93,7 +93,7 @@
       "date": "Dec 03",
       "full_date": "2026-12-03",
       "title": "2027 Ham Radio Predictions: Will Yaesu Launch a New Radio? Icom, Xiegu and Custom Firmware",
-      "views": 2340,
+      "views": 2354,
       "likes": 35,
       "video_id": "810NZu3qTNA"
     },
@@ -109,23 +109,23 @@
       "date": "Dec 10",
       "full_date": "2026-12-10",
       "title": "Yaesu VX-6R Is Disappearing: The Last VX Handheld After 20 Years",
-      "views": 2334,
-      "likes": 51,
+      "views": 2360,
+      "likes": 52,
       "video_id": "eWnHKfOV3Aw"
     },
     {
       "date": "Dec 17",
       "full_date": "2026-12-17",
       "title": "Yaesu FT-891 Hacked: Custom Firmware for the 10 Year Old Rig Yaesu Left Behind",
-      "views": 26842,
-      "likes": 562,
+      "views": 27067,
+      "likes": 567,
       "video_id": "YKIxAs_NAbo"
     },
     {
       "date": "Dec 19",
       "full_date": "2026-12-19",
       "title": "Rory&#39;s 2027 Wild Card: Ham2K PoLo Takes Over Contest Logging",
-      "views": 420,
+      "views": 423,
       "likes": 18,
       "video_id": "pZ7R3UhKYZg"
     },
@@ -133,7 +133,7 @@
       "date": "Dec 21",
       "full_date": "2026-12-21",
       "title": "Yaesu Never Added This: Power and SWR Together on the FT-891",
-      "views": 1688,
+      "views": 1773,
       "likes": 32,
       "video_id": "64-6hUTVZ-s"
     },
@@ -141,8 +141,8 @@
       "date": "Dec 23",
       "full_date": "2026-12-23",
       "title": "The FT-891 BAND Button, Fixed",
-      "views": 608,
-      "likes": 13,
+      "views": 642,
+      "likes": 15,
       "video_id": "BJiWE3OsbHU"
     },
     {
